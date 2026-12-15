@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - LetsToDo!</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../Image/Icon_LetsToDo!-Without_Bg.png"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body class="auth">
+    <div class="auth-card">
+      <a href="index.html"
+        ><img
+          src="../Image/Logo LetsToDo!-Without Bg.png"
+          alt="LetsToDo!"
+          class="logo"
+      /></a>
+      <h1>Welcome back!</h1>
+      <p class="sub">Login to continue to your tasks.</p>
+
+      <form action="dashboard.html" method="get">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <div class="field-row">
+          <a href="forgot_password.html" class="link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Login</button>
+        <p class="note">Demo version: please don't use your real account</p>
+      </form>
+
+      <p class="alt">New here? <a href="register.html">Create an account</a></p>
+    </div>
+   <p><span class="demo-badge">Demo Version 0.1</span></p>
+    </footer>
+</html>
